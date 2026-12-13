@@ -2,17 +2,7 @@
 
 **BSc in Computer Science & Mathematics** 📍 Granada, Spain | ✉️ daniel5000.dhc@gmail.com | 🔗 [LinkedIn](https://www.linkedin.com/in/daniel-hidalgo-chica-66b5a63a0/)
 
-I am an undergraduate student focused on the intersection between theoretical mathematics and applied computer science, especially Machine Learning. I have a strong interest in finance, cybersecurity, and accessibility. Quite a Vim enthusiast too.
-
----
-
-### 🛠️ Technical Profile
-
-* **Languages:** C/C++, Java, Python, GDScript
-* **Tools & Environment:** Linux, Git/GitHub, Vim, Godot 4.
-* **Interests:** Machine Learning, Cybersecurity, Algorithm Design, Fintech.
-
----
+I am an undergraduate student focused on the intersection between theoretical mathematics and applied computer science, especially Machine Learning. I have a strong interest in Computer Vision and Interpretable AI, specially applied to high-stakes. Quite a Vim enthusiast too.
 
 ### 💻 Featured Projects
 
